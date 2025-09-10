@@ -1,0 +1,122 @@
+:root {
+  --bg: #fff8f0;
+  --card: #fff4e6;
+  --accent: #ff6b6b;
+  --muted: #555;
+  --light: #222;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--light);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--card);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  border-bottom: 4px solid rgba(0,0,0,0.05);
+}
+
+h1#titulo-site {
+  background: var(--accent);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  font-weight: 800;
+  display: inline-block;
+}
+
+/* Container principal */
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+/* Cada box */
+.box {
+  flex: 1;
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+/* Imagens */
+.box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Caixa de texto */
+.text-box h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+
+.text-box p {
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.25rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  color: var(--muted);
+}
+
+/* Layout responsivo */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .text-box h2 {
+    font-size: 1.3rem;
+  }
+
+  .text-box p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .container {
+    padding: 0.5rem;
+  }
+
+  .text-box h2 {
+    font-size: 1.2rem;
+  }
+
+  .text-box p {
+    font-size: 0.9rem;
+  }
+
+  .box img {
+    height: auto;
+  }
+}
